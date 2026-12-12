@@ -251,3 +251,13 @@ This public repository intentionally contains only a sanitized example configura
 ## Disclaimer
 
 This project is an independent automation utility built around Quest On Demand Migration PowerShell capabilities. It is not an official Quest Software or Microsoft product. Test all changes in a non-production migration project before production use.
+
+## Related Microsoft 365 projects
+
+Explore the complementary tools in this engineering portfolio:
+
+- [Tenant Assessment](https://github.com/Testingdevops22/Tenant-Assessment) — read-only readiness and evidence collection.
+- [Migration PM Agent Console](https://github.com/Testingdevops22/frontend-PM-agentic-app) — simulated migration management prototype.
+- [M365 Radar](https://github.com/Testingdevops22/m365-radar) — Microsoft 365 intelligence dashboard.
+- [Engineering portfolio and private project summaries](https://github.com/Testingdevops22/m365-radar/blob/main/PORTFOLIO.md).
+
